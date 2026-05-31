@@ -9,3 +9,5 @@ manifest.txt
 *.iml
 .claude/
 dist/
+config.bat
+node_modules
