@@ -3,6 +3,7 @@ Converts multiple PNG files into a single multi-size .ico file.
 Uses only Python stdlib — no Pillow needed.
 Each PNG is embedded as-is (PNG-compressed ICO, supported on Windows Vista+).
 """
+import lib.session
 import struct, os, sys
 
 def make_ico(png_paths, out_path):
